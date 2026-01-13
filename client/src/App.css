@@ -1,0 +1,35 @@
+:root {
+  --bg-primary: #0a0e27;
+  --bg-gradient: linear-gradient(135deg, #0f1419 0%, #1a1f35 50%, #0f1419 100%);
+  --bg-secondary: rgba(15, 20, 40, 0.4);
+  --bg-tertiary: rgba(30, 35, 60, 0.3);
+  --text-primary: #ffffff;
+  --text-secondary: #a0a8c0;
+  --border-color: rgba(100, 150, 255, 0.2);
+  --glow-blue: rgba(100, 150, 255, 0.5);
+  --glow-cyan: rgba(0, 255, 255, 0.4);
+  --glow-purple: rgba(150, 100, 255, 0.4);
+  --shadow-glow: 0 0 20px rgba(100, 150, 255, 0.3);
+  --input-bg: rgba(20, 25, 45, 0.5);
+  --message-bg: rgba(20, 30, 50, 0.6);
+  --message-own-bg: rgba(100, 150, 255, 0.2);
+  --hover-bg: rgba(100, 150, 255, 0.15);
+  --gradient-bottom: linear-gradient(90deg, 
+    rgba(0, 150, 255, 0.8) 0%,
+    rgba(150, 100, 255, 0.8) 25%,
+    rgba(255, 150, 100, 0.8) 50%,
+    rgba(255, 200, 100, 0.8) 75%,
+    rgba(100, 255, 150, 0.8) 100%
+  );
+}
+
+.app {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-primary);
+  position: relative;
+  overflow: hidden;
+}
